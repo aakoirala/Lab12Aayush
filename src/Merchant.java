@@ -1,4 +1,3 @@
-package PACKAGE_NAME;
-
-public class Merchant {
+public class Merchant extends GameCharacter{
 }
+

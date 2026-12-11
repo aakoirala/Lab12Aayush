@@ -1,4 +1,2 @@
-package PACKAGE_NAME;
-
-public class Champion {
+public class Champion Hero {
 }
